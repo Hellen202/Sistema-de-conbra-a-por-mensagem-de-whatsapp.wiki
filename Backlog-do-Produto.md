@@ -1,6 +1,7 @@
 # Histórias de Usuário
 
 | Identificador | História | Pontuação |
+| ---           | ---      |---        |
 |USO1           |                   
 |USO2           |
 |USO3           |
